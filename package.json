@@ -1,0 +1,41 @@
+{
+  "name": "lanternpix",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to search and add 16,600+ open-source SVG icons, React TSX components, CC0 illustrations, and printables from LanternPix.",
+  "type": "module",
+  "bin": {
+    "lanternpix": "./bin/lanternpix.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "svg",
+    "icons",
+    "react",
+    "tsx",
+    "illustrations",
+    "cli",
+    "cc0",
+    "mit",
+    "tailwind",
+    "design-system",
+    "lanternpix"
+  ],
+  "author": "LanternPix <info@lanternpix.com>",
+  "license": "MIT",
+  "homepage": "https://lanternpix.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lanternpix/lanternpix-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lanternpix/lanternpix-cli/issues"
+  }
+}
